@@ -1261,3 +1261,27 @@ code {
     padding-top: 1.6rem;
   }
 }
+
+
+.taster-demo {
+  margin: 1.15rem 0 0;
+}
+
+.taster-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid color-mix(in srgb, var(--accent-line) 45%, transparent);
+  background: #020202;
+}
+
+.taster-demo figcaption {
+  margin: 0.55rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.project-card .taster-demo {
+  margin-top: 0.95rem;
+}
