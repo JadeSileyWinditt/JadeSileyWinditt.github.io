@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jade Siley-Winditt">
+  <rect width="64" height="64" fill="#020202"/>
+  <polygon points="14,2 62,2 62,50 50,62 2,62 2,14" fill="none" stroke="#B8975A" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Saira, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#E3D2A8">JSW</text>
+</svg>

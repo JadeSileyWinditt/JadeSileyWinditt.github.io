@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Theme: black + champagne gold (default).
+  To switch to silver-and-black later, add data-theme="silver" to this <html> tag:
+    <html lang="en" data-theme="silver">
+  All colours live as CSS custom properties in styles.css.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Engineering portfolio of Jade Siley-Winditt — 10 repositories, prototype release scheduled for 1 January 2027.">
+  <meta name="theme-color" content="#020202">
+  <title>Jade Siley-Winditt — Prototypes, launching 1 January 2027</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">
+        <span class="wordmark-name">Jade Siley-Winditt</span>
+        <span class="wordmark-meta">Engineering</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-external" href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hud plate-main">
+        <div class="hud-inner plate-main-inner">
+          <div class="hud plate-title">
+            <div class="hud-inner">
+              <div class="plate-rule" aria-hidden="true"></div>
+              <h1 id="hero-title">
+                <span class="accent">Prototypes,</span>
+                launching
+                <span class="hero-date">1 January 2027</span>
+              </h1>
+            </div>
+          </div>
+          <div class="hero-blurb">
+            <h2>Dated in nine READMEs</h2>
+            <p>“Prototype release scheduled for January 1, 2027.” No GitHub Releases or tags yet: the date lives in-repo, and two public tasters run today.</p>
+          </div>
+          <div class="hero-identity">
+            <p class="identity-name">Jade Siley-Winditt</p>
+            <a class="identity-link" href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a>
+            <p class="identity-meta">10 repositories · 3 public · 7 private</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div class="stats-grid">
+        <article class="hud stat-tile">
+          <div class="hud-inner">
+            <p class="stat-value">10</p>
+            <h3 class="stat-label">Repositories</h3>
+            <p class="stat-note">No GitHub Releases or tags on any of them yet.</p>
+          </div>
+        </article>
+        <article class="hud stat-tile">
+          <div class="hud-inner">
+            <p class="stat-value">3 / 7</p>
+            <h3 class="stat-label">Public / private</h3>
+            <p class="stat-note">Public: the two tasters and the profile repo.</p>
+          </div>
+        </article>
+        <article class="hud stat-tile">
+          <div class="hud-inner">
+            <p class="stat-value">8 · 1 · 1</p>
+            <h3 class="stat-label">Languages</h3>
+            <p class="stat-note">Python ×8, SystemVerilog ×1 (6G baseband), none set on the profile.</p>
+          </div>
+        </article>
+        <article class="hud stat-tile">
+          <div class="hud-inner">
+            <p class="stat-value">01 · 01 · 2027</p>
+            <h3 class="stat-label">Prototype release</h3>
+            <p class="stat-note">Nine READMEs, one date.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <p class="eyebrow">Ten projects</p>
+        <h2 id="work-title">One account, one date.</h2>
+        <p class="section-lede">Four tracks, plus the profile repo. Nine READMEs close on the same line. The full source sits behind paid licences; public tasters let anyone evaluate first.</p>
+      </header>
+
+      <div class="track">
+        <h3 class="track-title">Compute fabric <span>2</span></h3>
+        <div class="project-grid">
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-public">Public taster</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">sovereign-compute-taster</a></h4>
+              <p class="project-desc">Controlled taster: one-command delay-tolerant placement and resume. Full source under paid license.</p>
+              <p class="project-extra">Jobs keep running when nodes disappear and packets drop. The taster shows k-of-n placement, a node kill, then resume after delay, in one command: <code>bash setup_and_run.sh</code>.</p>
+              <a class="project-link" href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">Soverign-Compute</h4>
+              <p class="project-desc">Framework for compute that remains usable when the link is intermittent and the ground segment cannot be assumed perfect.</p>
+              <p class="project-extra">The private full framework (the repo name is spelled as published). Multi-registry k-of-n placement, kill/failover across jurisdictions, and delay-tolerant resume. Full dual-ledger isolation, causal checks and production transport stay in the paid-licence source.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="track">
+        <h3 class="track-title">Raptor + tracks <span>3</span></h3>
+        <div class="project-grid">
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-public">Public taster</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a></h4>
+              <p class="project-desc">Controlled taster: one-command residual decision layer for Raptor-style engines. Full source under paid license.</p>
+              <p class="project-extra">A 33-engine stack with a 30/33 healthy floor and ≥ 0.7 twin agreement. “Missing history is never an error.” Isolated checks plus twin agreement can stand in for a full static fire. Run with <code>bash setup_and_run.sh</code>.</p>
+              <a class="project-link" href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">raptor-modular-verification</h4>
+              <p class="project-desc">Usable modular verification type for Raptor engines, built from Phx-passport residual logic. Supports isolated engine verification, swap, and handling limits.</p>
+              <p class="project-extra">Verify engines in isolation — no full-stack static fire required. Swap without invalidating the rest of the vehicle. Handling, stability and power-budget checks: “Dragon chair discipline”.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">Phx-passport</h4>
+              <p class="project-desc">A local node that keeps the track a job leaves behind, and does not call a miss memory.</p>
+              <p class="project-extra">Run <code>python track_store.py</code>: history is written to <code>data/tracks.json</code> and reloaded on the next run. Tracks survive restarts. Missing history returns an empty list, not a failure. A chaos test wipes the store mid-run; recovery does not error.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="track">
+        <h3 class="track-title">Silicon + security <span>2</span></h3>
+        <div class="project-grid">
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">SystemVerilog</span>
+              </div>
+              <h4 class="project-name">Ultra-low-power-6G-baseband-architecture</h4>
+              <p class="project-desc">2048-tile ultra-low-power 6G baseband processor — sub-THz ingest, ≤4 W envelope, 12–15× intensity reduction via AI pruning &amp; approximate computing.</p>
+              <p class="project-extra">12–15× is an ops-intensity target, not a full-system energy claim; worst-case net benefit can land nearer ~1.5–3×. Results are from the internal co-simulation model, not silicon measurements.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">holographic-horizon-shield-v2</h4>
+              <p class="project-desc">v2 of Holographic Horizon Shield: LLM defenses with Phi-3 integration and advanced boundary scans.</p>
+              <p class="project-extra">A stateless, high-concurrency Layer-7 API proxy for real-time detection and containment of adversarial LLM prompts. Keplerian boundary scan, no ML classifiers; breaches (calculated mass above 9.62 solar masses) go to the tarpit. Alpha prototype — the README heading “v2.2.0” is not a GitHub release or tag.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="track">
+        <h3 class="track-title">Physics demos <span>2</span></h3>
+        <div class="project-grid">
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">rubik-aero-demo</h4>
+              <p class="project-desc">Educational demo of discrete permutation (Rubik-style) advection for ideal fluid flow vs. dissipative case. Illustrates the melting Rubik's cube analogy and the missing viscous piece for real aerodynamics.</p>
+              <p class="project-extra">Structure-preserving discrete advection: volume-preserving rearrangements plus a near-wall model return Cd, Cl and L/D. Quick evaluation in about 30 seconds.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-private">Private</span>
+                <span class="lang">Python</span>
+              </div>
+              <h4 class="project-name">residue-theorem-2d-particle-simulator-</h4>
+              <p class="project-desc">Enhanced 2D particle physics engine rewritten with complex numbers, rational force fields generated by draggable poles, and residue-theorem / contour-integration foundations. Includes potential-flow visualiser mode.</p>
+              <p class="project-extra">Complex-number positions and velocities; rational force fields from draggable poles; net impulse follows the residue theorem. Live controls from the README: K Keplerian mode · J Joukowski airfoil · S Riemann sphere · B 1000-particle benchmark.</p>
+              <p class="coming-soon"><span>Coming soon</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="track">
+        <h3 class="track-title">Profile <span>1</span></h3>
+        <div class="project-grid">
+          <article class="hud project-card">
+            <div class="hud-inner">
+              <div class="card-meta">
+                <span class="badge badge-public">Public</span>
+                <span class="lang lang-none">No language set</span>
+              </div>
+              <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt" rel="noopener noreferrer">JadeSileyWinditt</a></h4>
+              <p class="project-desc">GitHub profile repository: access policy, evaluation window, and commercial terms for the private frameworks.</p>
+              <p class="project-extra">Holds the profile Readme, OVERVIEW.md, EVALUATION.md and COMMERCIAL.md. Temporary read-only collaborator access may be granted for a strict 7-day evaluation window after verification. “The full code is not public. The authorship is.”</p>
+              <a class="project-link" href="https://github.com/JadeSileyWinditt/JadeSileyWinditt" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <header class="section-head">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">6G hardware and distributed systems</h2>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>Jade Siley-Winditt is the author of Sovereign Compute and the private frameworks built under this name. The work covers low-power silicon, fault-tolerant networks, and compute for constrained terrestrial and orbital environments.</p>
+          <h3>What links them</h3>
+          <p>Nine READMEs close on the same line: “Prototype release scheduled for January 1, 2027.” Most repos share one-command setup, demo and chaos runs, and “missing history is never an error”. The full source sits behind paid licences; public tasters let anyone evaluate first.</p>
+        </div>
+
+        <aside class="hud about-quote" aria-label="Authorship">
+          <div class="hud-inner">
+            <blockquote>
+              <p>The full code is not public. The authorship is.</p>
+            </blockquote>
+            <p class="quote-note">Tasters are public today; the full source stays private under licence.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="access">
+        <h3 class="track-title">How to get it</h3>
+        <div class="access-grid">
+          <article class="hud access-card">
+            <div class="hud-inner">
+              <p class="access-kicker">Public taster</p>
+              <h4>2 free public repos</h4>
+              <p>One command: <code>bash setup_and_run.sh</code>. Evaluation only.</p>
+            </div>
+          </article>
+          <article class="hud access-card">
+            <div class="hud-inner">
+              <p class="access-kicker">Evaluation</p>
+              <h4>7 days read-only access</h4>
+              <p>Temporary collaborator access, on request, after verification.</p>
+            </div>
+          </article>
+          <article class="hud access-card">
+            <div class="hud-inner">
+              <p class="access-kicker">Full source</p>
+              <h4>Paid source licence</h4>
+              <p>Complete framework beyond the tasters. Commercial licences.</p>
+            </div>
+          </article>
+          <article class="hud access-card">
+            <div class="hud-inner">
+              <p class="access-kicker">Enquire</p>
+              <h4>Profile repo</h4>
+              <p>Access policy in the profile Readme. Terms: COMMERCIAL.md.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="hud contact-plate">
+        <div class="hud-inner contact-inner">
+          <div class="contact-title-block">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">See you on<br><span class="accent">1 January 2027</span></h2>
+          </div>
+          <div class="contact-details">
+            <p class="identity-name">Jade Siley-Winditt</p>
+            <p>
+              <a class="identity-link" href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a>
+            </p>
+            <p class="identity-meta">Two public tasters live today</p>
+            <p class="contact-email">
+              <span class="email-label">Email</span>
+              <a class="email-link" href="mailto:jadeavsileywinditt@gmail.com">jadeavsileywinditt@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a></p>
+    <p>Ten repositories, nine READMEs, one date. Start with the public tasters.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
