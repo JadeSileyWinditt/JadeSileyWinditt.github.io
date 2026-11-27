@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Phx-passport</title>
+  <desc id="d">A local node keeps the track a job leaves behind. History is stored in tracks.json and survives restarts. Missing history returns an empty list, not a failure. A chaos wipe mid-run recovers without error.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#a88b4a"/>
+    </marker>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1a17"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a6540"/>
+      <stop offset="100%" stop-color="#e3d2a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="340" fill="#020202"/>
+  <line x1="0" y1="0" x2="0" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="28" y1="0" x2="28" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="56" y1="0" x2="56" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="84" y1="0" x2="84" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="112" y1="0" x2="112" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="140" y1="0" x2="140" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="168" y1="0" x2="168" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="196" y1="0" x2="196" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="224" y1="0" x2="224" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="252" y1="0" x2="252" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="280" y1="0" x2="280" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="308" y1="0" x2="308" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="336" y1="0" x2="336" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="364" y1="0" x2="364" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="392" y1="0" x2="392" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="420" y1="0" x2="420" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="448" y1="0" x2="448" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="476" y1="0" x2="476" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="504" y1="0" x2="504" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="532" y1="0" x2="532" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="560" y1="0" x2="560" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="588" y1="0" x2="588" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="616" y1="0" x2="616" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="644" y1="0" x2="644" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="672" y1="0" x2="672" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="700" y1="0" x2="700" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="728" y1="0" x2="728" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="756" y1="0" x2="756" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="784" y1="0" x2="784" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="0" x2="800" y2="0" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="28" x2="800" y2="28" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="56" x2="800" y2="56" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="84" x2="800" y2="84" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="112" x2="800" y2="112" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="140" x2="800" y2="140" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="168" x2="800" y2="168" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="196" x2="800" y2="196" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="224" x2="800" y2="224" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="252" x2="800" y2="252" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="280" x2="800" y2="280" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="308" x2="800" y2="308" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="336" x2="800" y2="336" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <rect x="0.75" y="0.75" width="798.5" height="338.5" fill="none" stroke="#a88b4a" stroke-opacity="0.45" stroke-width="1.25"/>
+  <text x="24.0" y="28.0" text-anchor="start" fill="#b8975a" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.18em">PHX-PASSPORT</text>
+  <rect x="24" y="36" width="56" height="2" fill="url(#accentBar)"/>
+  
+  <path d="M38.0,90.0 H168.0 L178.0,100.0 V160.0 L168.0,170.0 H38.0 L28.0,160.0 V100.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="103.0" y="134.0" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Job track</text>
+  <line x1="182.0" y1="130.0" x2="222.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M236.0,90.0 H396.0 L406.0,100.0 V160.0 L396.0,170.0 H236.0 L226.0,160.0 V100.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="316.0" y="134.0" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">track_store.py</text>
+  <line x1="410.0" y1="130.0" x2="450.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M464.0,90.0 H624.0 L634.0,100.0 V160.0 L624.0,170.0 H464.0 L454.0,160.0 V100.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="544.0" y="120.4" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">tracks.json</text>
+  <text x="544.0" y="136.4" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">survives restarts</text>
+  <line x1="638.0" y1="130.0" x2="678.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M692.0,90.0 H762.0 L772.0,100.0 V160.0 L762.0,170.0 H692.0 L682.0,160.0 V100.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="727.0" y="134.0" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600" letter-spacing="0.06em">Reload</text>
+
+  <path d="M40.0,214.0 H376.0 L388.0,226.0 V278.0 L376.0,290.0 H40.0 L28.0,278.0 V226.0 Z" fill="#0a0908" stroke="#b8975a" stroke-width="1.25"/>
+  <text x="208.0" y="242.9" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">A miss is not a failure</text>
+  <text x="208.0" y="258.9" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">missing history returns an empty list</text>
+  <path d="M432.0,214.0 H760.0 L772.0,226.0 V278.0 L760.0,290.0 H432.0 L420.0,278.0 V226.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="596.0" y="242.9" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Chaos path</text>
+  <text x="596.0" y="258.9" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">wipe mid-run; recovery does not error</text>
+
+</svg>

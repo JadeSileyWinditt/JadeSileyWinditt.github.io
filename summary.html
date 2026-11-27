@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Theme: black + champagne gold (default).
+  To switch to silver-and-black later, add data-theme="silver" to this <html> tag:
+    <html lang="en" data-theme="silver">
+  All colours live as CSS custom properties in styles.css.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A one-page summary of Jade Siley-Winditt’s engineering frameworks: the problem each one solves, what the free taster shows, and what the paid version adds.">
+  <meta name="theme-color" content="#020202">
+  <title>Frameworks at a glance — Jade Siley-Winditt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#frameworks">Skip to frameworks</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-name">Jade Siley-Winditt</span>
+        <span class="wordmark-meta">Engineering</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="summary.html" aria-current="page">Summary</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a class="nav-external" href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="summary-hero" aria-labelledby="summary-title">
+      <div class="section-head">
+        <p class="eyebrow">Summary</p>
+        <h1 id="summary-title">Frameworks at a glance</h1>
+        <p class="section-lede">For each framework on this site: the problem it solves, what the free taster shows, and what the paid version adds beyond the taster. Architecture diagrams sit with each entry. Where a measured figure is shown, the existing label is kept — including that some results are from co-simulation, not silicon. No prices are listed here because none are published in the source materials.</p>
+      </div>
+      <p class="summary-note">Two public tasters run today. The other works are private prototypes. Temporary read-only collaborator access may be granted for a strict 7-day evaluation window after verification. Full source is under a paid source licence. Enquire via the contact address, or the profile Readme and COMMERCIAL.md.</p>
+      <nav class="summary-toc" aria-label="Frameworks on this page">
+        <ol>
+          <li><a href="#sovereign-compute">Sovereign Compute</a></li>
+          <li><a href="#raptor-residual">Raptor residual</a></li>
+          <li><a href="#raptor-modular">Raptor modular verification</a></li>
+          <li><a href="#phx-passport">Phx-passport</a></li>
+          <li><a href="#six-g-baseband">6G baseband</a></li>
+          <li><a href="#horizon-shield">Horizon Shield</a></li>
+          <li><a href="#rubik-aero">Rubik Aero</a></li>
+          <li><a href="#residue-theorem">Residue-theorem engine</a></li>
+        </ol>
+      </nav>
+    </section>
+
+    <div id="frameworks" class="frameworks">
+
+      <article class="hud framework" id="sovereign-compute">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Compute fabric</p>
+            <h2>Sovereign Compute</h2>
+            <p class="framework-meta"><span class="badge badge-public">Public taster</span> <span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>Jobs keep running when nodes disappear and packets drop. The framework is for compute that remains usable when the link is intermittent and the ground segment cannot be assumed perfect. The private prototype is a multi-jurisdiction, delay-tolerant compute fabric. “Nodes carry passports. Jobs do not.”</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">sovereign-compute-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It shows k-of-n placement, a node kill, then resume after delay; packet drops on a real UDP loopback; and state that survives restart. The taster is provided for evaluation only.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>The taster does not include full dual-ledger isolation, causal checks, production transport, or the complete framework. Those stay in the paid-licence source (published private repository name: Soverign-Compute).</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/sovereign-compute.svg" width="800" height="340" alt="Architecture diagram for Sovereign Compute: a job is placed k-of-n onto T0, T1 and T2 nodes; a kill or drop is followed by delay-tolerant resume. The taster uses a UDP loopback with drop and delay. Paid source keeps dual-ledger isolation, causal checks and production transport.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="hud framework" id="raptor-residual">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Raptor + tracks</p>
+            <h2>Raptor residual layer</h2>
+            <p class="framework-meta"><span class="badge badge-public">Public taster</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>A restart-safe residual confidence decision layer for Raptor-style engines.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with a 30/33 healthy floor and twin agreement of at least 0.7. “Missing history is never an error.” Isolated checks plus twin agreement can stand in for a full static fire. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>The taster states that the full implementation is not open source and that commercial licences are available. What the paid source adds beyond this taster is not itemised in the published materials. Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/raptor-residual.svg" width="800" height="340" alt="Architecture diagram for the Raptor residual layer: a 33-engine stack feeds residual confidence per engine; isolated checks plus twin agreement of at least 0.7 produce a stack decision with a 30 of 33 healthy floor. Missing history is never an error.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="hud framework" id="raptor-modular">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Raptor + tracks</p>
+            <h2>Raptor modular verification</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>Usable modular verification for Raptor engines, built from Phx-passport residual logic: verify in isolation, swap without invalidating the rest of the vehicle, and run handling, stability and power-budget checks (“Dragon chair discipline”).</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository for this work. It is a private prototype.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/raptor-modular.svg" width="800" height="340" alt="Architecture diagram for Raptor modular verification: Phx-passport residual logic feeds isolated verification, then a swap that leaves the rest of the vehicle valid, under handling, stability and power-budget checks.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="hud framework" id="phx-passport">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Raptor + tracks</p>
+            <h2>Phx-passport</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>A local node that keeps the track a job leaves behind, and does not call a miss memory.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository. The profile evaluation guide lists Phx-passport among the private one-command entry points available in a 7-day read-only evaluation window after verification: the entry point installs what is needed, runs the main demo, then runs the chaos suite. In-repo, <code>python track_store.py</code> writes history to <code>data/tracks.json</code>, which survives restarts; missing history returns an empty list, not a failure; a chaos test wipes the store mid-run and recovery does not error.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/phx-passport.svg" width="800" height="340" alt="Architecture diagram for Phx-passport: a job track is written by track_store.py to tracks.json, which survives restarts. Missing history returns an empty list. A chaos wipe mid-run recovers without error.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="hud framework" id="six-g-baseband">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Silicon + security</p>
+            <h2>Ultra-low-power 6G baseband</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>A 2048-tile ultra-low-power 6G baseband: sub-THz ingest in a ≤ 4 W envelope, with a 12–15× ops-intensity target via AI pruning and approximate computing.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository. The profile evaluation guide lists this work among the private one-command entry points (demo, then chaos). An importable envelope check is described (<code>python envelope.py</code> / <code>stays_under_envelope(...)</code>). A chaos test spikes load and confirms the TBU path brings power back under the envelope.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/6g-baseband.svg" width="800" height="340" alt="Architecture diagram for the 6G baseband: sub-THz ingest into a 2048-tile array, under a TBU, prune and intensity control policy, held to a 4 watt envelope. Co-simulation figures, not silicon measurements, are shown on the diagram.">
+            </figure>
+          </div>
+          <aside class="framework-results">
+            <h3>Measured results</h3>
+            <p>The 12–15× figure is an ops-intensity target, not a full-system energy claim including SRAM, DRAM and control overhead. Worst-case net benefit can land nearer about 1.5–3×. The hard thermal claim is the ≤ 4 W envelope under the control policy. The figures below are from the internal co-simulation model, not silicon measurements.</p>
+            <ul class="result-list">
+              <li><span class="result-value">8.4 W</span> unconstrained over-subscription peak <span class="result-tag">co-simulation</span></li>
+              <li><span class="result-value">0.92 W</span> controlled peak (TBU + prune + intensity) <span class="result-tag">co-simulation</span></li>
+              <li><span class="result-value">2.8 W</span> intensity-cap design power <span class="result-tag">co-simulation</span></li>
+              <li><span class="result-value">4.0 W</span> thermal envelope — respected <span class="result-tag">co-simulation</span></li>
+            </ul>
+          </aside>
+        </div>
+      </article>
+
+      <article class="hud framework" id="horizon-shield">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Silicon + security</p>
+            <h2>Holographic Horizon Shield</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>Real-time detection and containment of adversarial LLM prompts. A stateless, high-concurrency Layer-7 API proxy, with Phi-3 integration and boundary scans, designed to sit in front of LangChain, Semantic Kernel, Phi-3, or any LLM endpoint.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository. The work is an alpha prototype. It uses a deterministic Keplerian boundary scan with no ML classifiers; breaches (calculated mass above 9.62 solar masses) go to the tarpit. The core Keplerian engine and asynchronous tarpit are described as operational. A FastAPI gateway with health telemetry, a structured adversarial tensor test suite, CI security scanning, and Docker Compose for local evaluation are described in the materials. The README heading “v2.2.0” is not a GitHub release or tag. Greater than 5,000 RPS and multi-language coefficient calibration remain under active evaluation. It is not recommended for mission-critical production use without isolated sandbox testing.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>The work is described as source-available. Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/horizon-shield.svg" width="800" height="340" alt="Architecture diagram for Horizon Shield: a Layer-7 request is run through a Keplerian boundary scan with no ML classifiers. Traffic under the breach line continues to an LLM endpoint; calculated mass above 9.62 solar masses is sent to the tarpit.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="hud framework" id="rubik-aero">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Physics demos</p>
+            <h2>Rubik Aero</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>An educational demo of structure-preserving discrete advection for aerodynamic force prediction. Volume-preserving rearrangements plus a near-wall model return Cd, Cl and L/D.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository. A quick evaluation of about 30 seconds is described in-repo: after <code>pip install numpy</code>, <code>python quick_eval.py</code> prints Cd, Cl and L/D for a standard airfoil case.</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>Commercial evaluation and source licence terms are present in the materials. What a paid version adds beyond that evaluation path is not itemised. Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/rubik-aero.svg" width="800" height="340" alt="Architecture diagram for Rubik Aero: volume-preserving rearrangements plus a near-wall model return drag, lift and lift-to-drag for a standard airfoil case.">
+            </figure>
+          </div>
+          <aside class="framework-results">
+            <h3>Measured results</h3>
+            <p>No published Cd, Cl or L/D figures appear on the site or in the launch materials. A NACA 0012 comparison is described; divergence is expected and reported. The near-wall model is not calibrated to wind-tunnel data.</p>
+          </aside>
+        </div>
+      </article>
+
+      <article class="hud framework" id="residue-theorem">
+        <div class="hud-inner">
+          <header class="framework-head">
+            <p class="eyebrow">Physics demos</p>
+            <h2>Residue-theorem particle engine</h2>
+            <p class="framework-meta"><span class="badge badge-private">Private prototype</span></p>
+          </header>
+          <div class="framework-grid">
+            <div class="framework-facts">
+              <section>
+                <h3>The problem</h3>
+                <p>A 2D particle engine on complex numbers and the residue theorem. Rational force fields come from draggable poles; the engine includes a potential-flow visualiser.</p>
+              </section>
+              <section>
+                <h3>What the free taster shows</h3>
+                <p>There is no public taster repository. In-repo modes noted in the materials are Keplerian, Joukowski, Riemann sphere, and a 1000-particle benchmark (keys K, J, S and B).</p>
+              </section>
+              <section>
+                <h3>What the paid version adds</h3>
+                <p>Commercial evaluation and source licence terms are present in the materials. Full version details on request.</p>
+              </section>
+            </div>
+            <figure class="framework-diagram">
+              <img src="media/diagrams/residue-theorem.svg" width="800" height="340" alt="Architecture diagram for the residue-theorem particle engine: poles on the complex plane supply an impulse through the residue theorem, which drives a potential-flow visualiser.">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a></p>
+    <p>Ten repositories, nine READMEs, one date. Start with the public tasters.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

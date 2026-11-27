@@ -1050,3 +1050,214 @@ code {
 .gallery-card .poster-note + figcaption {
   margin-top: 0.35rem;
 }
+
+/* -------------------------------------------------------------------------- */
+/* Frameworks summary                                                         */
+/* -------------------------------------------------------------------------- */
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.summary-hero {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 2.2rem var(--gutter) 0.4rem;
+}
+
+.summary-hero h1 {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.summary-note {
+  max-width: 52rem;
+  margin: 0 0 1.8rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.summary-toc {
+  margin: 0 0 0.6rem;
+}
+
+.summary-toc ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.summary-toc a {
+  color: var(--accent-hi);
+  text-decoration: none;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.summary-toc a:hover,
+.summary-toc a:focus-visible {
+  color: var(--accent);
+}
+
+.frameworks {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0.4rem var(--gutter) 2.4rem;
+  display: grid;
+  gap: 1.15rem;
+}
+
+.framework .hud-inner {
+  padding: 1.4rem 1.35rem 1.5rem;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--bg) 30%, var(--panel)) 0%, var(--panel) 100%);
+}
+
+.framework-head {
+  margin-bottom: 1.15rem;
+}
+
+.framework-head h2 {
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.65rem;
+}
+
+.framework-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.framework-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.framework-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem 1.2rem;
+}
+
+.framework-facts h3,
+.framework-results h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.framework-facts p,
+.framework-results p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.framework-facts a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.framework-facts a:hover,
+.framework-facts a:focus-visible {
+  color: var(--accent);
+}
+
+.framework-facts code {
+  font-family: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+  font-size: 0.86em;
+  color: var(--accent-hi);
+  background: var(--placeholder-bg);
+  padding: 0.05em 0.3em;
+  border: 1px solid color-mix(in srgb, var(--accent-line) 35%, transparent);
+  white-space: nowrap;
+}
+
+.framework-diagram {
+  margin: 0;
+}
+
+.framework-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid color-mix(in srgb, var(--accent-line) 45%, transparent);
+  background: var(--bg);
+}
+
+.framework-results {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid color-mix(in srgb, var(--accent-line) 45%, transparent);
+}
+
+.result-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1rem;
+}
+
+.result-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.55rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.65rem 0.75rem;
+  background: var(--placeholder-bg);
+  border: 1px solid color-mix(in srgb, var(--accent-line) 35%, transparent);
+}
+
+.result-value {
+  color: var(--text);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.result-tag {
+  margin-left: auto;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .framework-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .result-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .summary-hero {
+    padding-top: 1.6rem;
+  }
+}

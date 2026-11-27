@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Ultra-low-power 6G baseband</title>
+  <desc id="d">Sub-THz ingest into a 2048-tile array, under a control policy of TBU, prune and intensity, held to a 4 watt envelope. Co-simulation figures, not silicon measurements: unconstrained peak 8.4 W, controlled peak 0.92 W, intensity-cap design power 2.8 W, thermal envelope 4.0 W respected.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#a88b4a"/>
+    </marker>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1a17"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a6540"/>
+      <stop offset="100%" stop-color="#e3d2a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="340" fill="#020202"/>
+  <line x1="0" y1="0" x2="0" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="28" y1="0" x2="28" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="56" y1="0" x2="56" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="84" y1="0" x2="84" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="112" y1="0" x2="112" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="140" y1="0" x2="140" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="168" y1="0" x2="168" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="196" y1="0" x2="196" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="224" y1="0" x2="224" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="252" y1="0" x2="252" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="280" y1="0" x2="280" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="308" y1="0" x2="308" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="336" y1="0" x2="336" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="364" y1="0" x2="364" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="392" y1="0" x2="392" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="420" y1="0" x2="420" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="448" y1="0" x2="448" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="476" y1="0" x2="476" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="504" y1="0" x2="504" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="532" y1="0" x2="532" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="560" y1="0" x2="560" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="588" y1="0" x2="588" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="616" y1="0" x2="616" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="644" y1="0" x2="644" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="672" y1="0" x2="672" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="700" y1="0" x2="700" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="728" y1="0" x2="728" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="756" y1="0" x2="756" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="784" y1="0" x2="784" y2="340" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="0" x2="800" y2="0" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="28" x2="800" y2="28" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="56" x2="800" y2="56" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="84" x2="800" y2="84" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="112" x2="800" y2="112" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="140" x2="800" y2="140" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="168" x2="800" y2="168" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="196" x2="800" y2="196" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="224" x2="800" y2="224" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="252" x2="800" y2="252" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="280" x2="800" y2="280" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="308" x2="800" y2="308" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <line x1="0" y1="336" x2="800" y2="336" stroke="#b8975a" stroke-opacity="0.06" stroke-width="0.6"/>
+  <rect x="0.75" y="0.75" width="798.5" height="338.5" fill="none" stroke="#a88b4a" stroke-opacity="0.45" stroke-width="1.25"/>
+  <text x="24.0" y="28.0" text-anchor="start" fill="#b8975a" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.18em">ULTRA-LOW-POWER 6G BASEBAND</text>
+  <rect x="24" y="36" width="56" height="2" fill="url(#accentBar)"/>
+  
+  <path d="M38.0,86.0 H138.0 L148.0,96.0 V164.0 L138.0,174.0 H38.0 L28.0,164.0 V96.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="88.0" y="119.4" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Sub-THz</text>
+  <text x="88.0" y="135.4" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">ingest</text>
+  <line x1="152.0" y1="130.0" x2="168.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M175.0,86.0 H185.0 L188.0,89.0 V97.0 L185.0,100.0 H175.0 L172.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M195.0,86.0 H205.0 L208.0,89.0 V97.0 L205.0,100.0 H195.0 L192.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M215.0,86.0 H225.0 L228.0,89.0 V97.0 L225.0,100.0 H215.0 L212.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M235.0,86.0 H245.0 L248.0,89.0 V97.0 L245.0,100.0 H235.0 L232.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M255.0,86.0 H265.0 L268.0,89.0 V97.0 L265.0,100.0 H255.0 L252.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M275.0,86.0 H285.0 L288.0,89.0 V97.0 L285.0,100.0 H275.0 L272.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M295.0,86.0 H305.0 L308.0,89.0 V97.0 L305.0,100.0 H295.0 L292.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M315.0,86.0 H325.0 L328.0,89.0 V97.0 L325.0,100.0 H315.0 L312.0,97.0 V89.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M175.0,104.0 H185.0 L188.0,107.0 V115.0 L185.0,118.0 H175.0 L172.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M195.0,104.0 H205.0 L208.0,107.0 V115.0 L205.0,118.0 H195.0 L192.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M215.0,104.0 H225.0 L228.0,107.0 V115.0 L225.0,118.0 H215.0 L212.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M235.0,104.0 H245.0 L248.0,107.0 V115.0 L245.0,118.0 H235.0 L232.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M255.0,104.0 H265.0 L268.0,107.0 V115.0 L265.0,118.0 H255.0 L252.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M275.0,104.0 H285.0 L288.0,107.0 V115.0 L285.0,118.0 H275.0 L272.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M295.0,104.0 H305.0 L308.0,107.0 V115.0 L305.0,118.0 H295.0 L292.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M315.0,104.0 H325.0 L328.0,107.0 V115.0 L325.0,118.0 H315.0 L312.0,115.0 V107.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M175.0,122.0 H185.0 L188.0,125.0 V133.0 L185.0,136.0 H175.0 L172.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M195.0,122.0 H205.0 L208.0,125.0 V133.0 L205.0,136.0 H195.0 L192.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M215.0,122.0 H225.0 L228.0,125.0 V133.0 L225.0,136.0 H215.0 L212.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M235.0,122.0 H245.0 L248.0,125.0 V133.0 L245.0,136.0 H235.0 L232.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M255.0,122.0 H265.0 L268.0,125.0 V133.0 L265.0,136.0 H255.0 L252.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M275.0,122.0 H285.0 L288.0,125.0 V133.0 L285.0,136.0 H275.0 L272.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M295.0,122.0 H305.0 L308.0,125.0 V133.0 L305.0,136.0 H295.0 L292.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M315.0,122.0 H325.0 L328.0,125.0 V133.0 L325.0,136.0 H315.0 L312.0,133.0 V125.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M175.0,140.0 H185.0 L188.0,143.0 V151.0 L185.0,154.0 H175.0 L172.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M195.0,140.0 H205.0 L208.0,143.0 V151.0 L205.0,154.0 H195.0 L192.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M215.0,140.0 H225.0 L228.0,143.0 V151.0 L225.0,154.0 H215.0 L212.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M235.0,140.0 H245.0 L248.0,143.0 V151.0 L245.0,154.0 H235.0 L232.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M255.0,140.0 H265.0 L268.0,143.0 V151.0 L265.0,154.0 H255.0 L252.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M275.0,140.0 H285.0 L288.0,143.0 V151.0 L285.0,154.0 H275.0 L272.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M295.0,140.0 H305.0 L308.0,143.0 V151.0 L305.0,154.0 H295.0 L292.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/><path d="M315.0,140.0 H325.0 L328.0,143.0 V151.0 L325.0,154.0 H315.0 L312.0,151.0 V143.0 Z" fill="#121110" stroke="#a88b4a" stroke-width="0.8"/>
+  <text x="252.0" y="174.0" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.1em">2048-tile array</text>
+  <line x1="336.0" y1="130.0" x2="372.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M386.0,86.0 H562.0 L572.0,96.0 V164.0 L562.0,174.0 H386.0 L376.0,164.0 V96.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="474.0" y="119.4" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Control policy</text>
+  <text x="474.0" y="135.4" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">TBU  ·  prune  ·  intensity</text>
+  <line x1="576.0" y1="130.0" x2="612.0" y2="130.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M626.0,86.0 H762.0 L772.0,96.0 V164.0 L762.0,174.0 H626.0 L616.0,164.0 V96.0 Z" fill="#0a0908" stroke="#b8975a" stroke-width="1.25"/>
+  <text x="694.0" y="119.4" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">≤ 4 W</text>
+  <text x="694.0" y="135.4" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">envelope</text>
+
+  <text x="28.0" y="230.0" text-anchor="start" fill="#b8975a" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="10" font-weight="500" letter-spacing="0.16em">CO-SIMULATION  ·  NOT SILICON MEASUREMENTS</text>
+  <path d="M38.0,246.0 H194.0 L204.0,256.0 V302.0 L194.0,312.0 H38.0 L28.0,302.0 V256.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="116.0" y="271.1" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" letter-spacing="0.06em">8.4 W</text>
+  <text x="116.0" y="287.1" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">unconstrained peak</text>
+  <path d="M226.0,246.0 H382.0 L392.0,256.0 V302.0 L382.0,312.0 H226.0 L216.0,302.0 V256.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="304.0" y="271.1" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" letter-spacing="0.06em">0.92 W</text>
+  <text x="304.0" y="287.1" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">controlled peak</text>
+  <path d="M414.0,246.0 H570.0 L580.0,256.0 V302.0 L570.0,312.0 H414.0 L404.0,302.0 V256.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
+  <text x="492.0" y="271.1" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" letter-spacing="0.06em">2.8 W</text>
+  <text x="492.0" y="287.1" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">intensity-cap design</text>
+  <path d="M602.0,246.0 H762.0 L772.0,256.0 V302.0 L762.0,312.0 H602.0 L592.0,302.0 V256.0 Z" fill="#0a0908" stroke="#b8975a" stroke-width="1.25"/>
+  <text x="682.0" y="271.1" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" letter-spacing="0.06em">4.0 W</text>
+  <text x="682.0" y="287.1" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">envelope — respected</text>
+
+</svg>
