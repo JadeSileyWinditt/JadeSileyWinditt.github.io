@@ -1191,6 +1191,28 @@ code {
   white-space: nowrap;
 }
 
+.framework-pricing {
+  margin: 0;
+  padding: 0.85rem 0 0;
+  border-top: 1px solid color-mix(in srgb, var(--accent-line) 45%, transparent);
+}
+
+.framework-pricing h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.framework-pricing p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
 .framework-diagram {
   margin: 0;
 }
