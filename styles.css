@@ -1521,41 +1521,44 @@ code {
 
 .about-person {
   display: grid;
-  grid-template-columns: minmax(8.5rem, 12rem) minmax(0, 1fr);
-  gap: 1rem;
-  align-items: stretch;
-  margin-bottom: 1.6rem;
+  grid-template-columns: minmax(14rem, 20rem) minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.about-photo {
+  margin: 0;
 }
 
 .about-photo .hud-inner {
-  min-height: 12rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background:
-    linear-gradient(160deg, color-mix(in srgb, var(--bg-ramp) 55%, var(--panel)) 0%, var(--panel) 70%);
+  padding: 0;
+  min-height: 0;
+  background: var(--panel);
+  overflow: hidden;
 }
 
-.placeholder-label,
-.placeholder-background {
-  margin: 0;
-  color: var(--accent);
-  font-weight: 650;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  font-size: 0.82rem;
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
 }
 
-.placeholder-background {
-  margin-top: 1rem;
-  padding: 0.85rem 1rem;
-  border: 1px dashed var(--accent-line);
-  color: var(--accent-hi);
+.about-person-copy p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 0 0 1rem;
 }
 
 .about-person-copy p:first-child {
   color: var(--text);
   font-size: 1.12rem;
+}
+
+.about-person-copy p:last-child {
+  margin-bottom: 0;
 }
 
 .access-card a {
@@ -1594,7 +1597,7 @@ code {
     grid-template-columns: 1fr;
   }
 
-  .about-photo .hud-inner {
-    min-height: 8rem;
+  .about-photo {
+    max-width: 22rem;
   }
 }
