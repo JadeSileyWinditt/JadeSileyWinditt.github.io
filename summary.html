@@ -9,12 +9,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A one-page summary of Jade Siley-Winditt’s engineering frameworks: the problem each one solves, what the free taster shows, and what the paid version adds.">
+  <meta name="description" content="Jobs keep running when nodes disappear and packets drop. A one-page summary of what each framework does, what the free one-command taster shows, and what the paid version adds.">
   <meta name="theme-color" content="#020202">
   <title>Frameworks at a glance — Jade Siley-Winditt</title>
   <link rel="canonical" href="https://jadesileywinditt.github.io/summary.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jadesileywinditt.github.io/summary.html">
   <meta property="og:title" content="Frameworks at a glance — Jade Siley-Winditt">
-  <meta property="og:description" content="A one-page summary of Jade Siley-Winditt’s engineering frameworks: the problem each one solves, what the free taster shows, and what the paid version adds.">
+  <meta property="og:description" content="Jobs keep running when nodes disappear and packets drop. A one-page summary of what each framework does, what the free one-command taster shows, and what the paid version adds.">
+  <meta property="og:image" content="https://jadesileywinditt.github.io/media/og-image.png">
+  <meta property="og:image:alt" content="Sovereign Compute: jobs keep running when nodes disappear and packets drop. Run the taster with bash setup_and_run.sh.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frameworks at a glance — Jade Siley-Winditt">
+  <meta name="twitter:description" content="Jobs keep running when nodes disappear and packets drop. A one-page summary of what each framework does, what the free one-command taster shows, and what the paid version adds.">
+  <meta name="twitter:image" content="https://jadesileywinditt.github.io/media/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,6 +48,7 @@
           <li><a href="index.html#gallery">Gallery</a></li>
           <li><a href="summary.html" aria-current="page">Summary</a></li>
           <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
           <li><a href="index.html#contact">Contact</a></li>
           <li><a class="nav-external" href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">GitHub</a></li>
         </ul>
@@ -52,7 +63,7 @@
         <h1 id="summary-title">Frameworks at a glance</h1>
         <p class="section-lede">For each framework on this site: the problem it solves, what the free taster shows, and what the paid version adds beyond the taster. Architecture diagrams sit with each entry. Where a measured figure is shown, the existing label is kept — including that some results are from co-simulation, not silicon. Starting prices for a research or individual licence are listed with each framework.</p>
       </div>
-      <p class="summary-note">Two public tasters run today. The other works are private prototypes. Temporary read-only collaborator access may be granted for a strict 7-day evaluation window after verification. Full source is under a paid source licence. Enquire via the contact address, or the profile Readme and COMMERCIAL.md.</p>
+      <p class="summary-note">Two public tasters run today. The other works are private prototypes. Temporary read-only collaborator access may be granted for a strict 7-day evaluation window after verification. Full source is under a paid source licence. Enquire via <a href="mailto:jadeavsileywinditt@gmail.com?subject=Evaluation%20%E2%80%93%20%5Borganisation%5D%20%E2%80%93%20%5Bintended%20use%5D">jadeavsileywinditt@gmail.com</a>, or the <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt/blob/main/Readme.md" rel="noopener noreferrer">profile Readme</a> and <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt/blob/main/COMMERCIAL.md" rel="noopener noreferrer">COMMERCIAL.md</a>.</p>
       <nav class="summary-toc" aria-label="Frameworks on this page">
         <ol>
           <li><a href="#sovereign-compute">Sovereign Compute</a></li>
@@ -126,7 +137,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with a 30/33 healthy floor and twin agreement of at least 0.7. “Missing history is never an error.” Isolated checks plus twin agreement can stand in for a full static fire. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with a 30/33 healthy floor and twin agreement of at least 0.7. “Missing history is never an error.” Isolated checks plus twin agreement are presented as a possible stand-in for a full static fire, provided the 30/33 healthy floor is met; the stack rule still forces a real test when too many engines are degraded. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -164,7 +175,7 @@
             <div class="framework-facts">
               <section>
                 <h3>The problem</h3>
-                <p>Usable modular verification for Raptor engines, built from Phx-passport residual logic: verify in isolation, swap without invalidating the rest of the vehicle, and run handling, stability and power-budget checks (“Dragon chair discipline”).</p>
+                <p>Usable modular verification for Raptor engines, built from Phx-passport residual logic: verify in isolation, with the aim of avoiding a full-stack static fire, swap without invalidating the rest of the vehicle, and run handling, stability and power-budget checks (referred to in the materials as “Dragon chair discipline”).</p>
               </section>
               <section>
                 <h3>What the free taster shows</h3>
@@ -232,7 +243,7 @@
             <div class="framework-facts">
               <section>
                 <h3>The problem</h3>
-                <p>A 2048-tile ultra-low-power 6G baseband: sub-THz ingest in a ≤ 4 W envelope, with a 12–15× ops-intensity target via AI pruning and approximate computing.</p>
+                <p>A co-simulation model of a 2048-tile ultra-low-power 6G baseband architecture — not silicon measurements: sub-THz ingest in a ≤ 4 W envelope, with a 12–15× ops-intensity target via AI pruning and approximate computing.</p>
               </section>
               <section>
                 <h3>What the free taster shows</h3>
@@ -280,7 +291,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>There is no public taster repository. The work is an alpha prototype. It uses a deterministic Keplerian boundary scan with no ML classifiers; breaches (calculated mass above 9.62 solar masses) go to the tarpit. The core Keplerian engine and asynchronous tarpit are described as operational. A FastAPI gateway with health telemetry, a structured adversarial tensor test suite, CI security scanning, and Docker Compose for local evaluation are described in the materials. The README heading “v2.2.0” is not a GitHub release or tag. Greater than 5,000 RPS and multi-language coefficient calibration remain under active evaluation. It is not recommended for mission-critical production use without isolated sandbox testing.</p>
+                <p>There is no public taster repository. The work is an alpha prototype. It uses a deterministic Keplerian boundary scan with no ML classifiers; the scan sends requests whose calculated mass is above the project’s published threshold (9.62 solar masses) to the tarpit. The core Keplerian engine and asynchronous tarpit are described as operational. A FastAPI gateway with health telemetry, a structured adversarial tensor test suite, CI security scanning, and Docker Compose for local evaluation are described in the materials. The README heading “v2.2.0” is not a GitHub release or tag. Greater than 5,000 RPS and multi-language coefficient calibration remain under active evaluation. It is not recommended for mission-critical production use without isolated sandbox testing.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -293,7 +304,7 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/horizon-shield.svg" width="800" height="340" alt="Architecture diagram for Horizon Shield: a Layer-7 request is run through a Keplerian boundary scan with no ML classifiers. Traffic under the breach line continues to an LLM endpoint; calculated mass above 9.62 solar masses is sent to the tarpit.">
+              <img src="media/diagrams/horizon-shield.svg" width="800" height="340" alt="Architecture diagram for Horizon Shield: a Layer-7 request is run through a Keplerian boundary scan with no ML classifiers. Traffic under the breach line continues to an LLM endpoint; requests whose calculated mass is above the project’s published threshold (9.62 solar masses) are sent to the tarpit.">
             </figure>
           </div>
         </div>
@@ -375,8 +386,9 @@
   </main>
 
   <footer class="site-footer">
-    <p><a href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a></p>
-    <p>Ten repositories, nine READMEs, one date. Start with the public tasters.</p>
+    <p><a href="https://github.com/JadeSileyWinditt" rel="noopener noreferrer">github.com/JadeSileyWinditt</a> · <a href="mailto:jadeavsileywinditt@gmail.com?subject=Evaluation%20%E2%80%93%20%5Borganisation%5D%20%E2%80%93%20%5Bintended%20use%5D">jadeavsileywinditt@gmail.com</a> · <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">Run the taster</a></p>
+    <p>Start with the public tasters.</p>
+    <p class="grok-note">Site copy written with assistance from Grok</p>
   </footer>
 
   <script src="script.js"></script>

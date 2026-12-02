@@ -298,7 +298,11 @@ code {
 .hero {
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 2.2rem var(--gutter) 0.5rem;
+  padding: 2.2rem var(--gutter) 2.4rem;
+  min-height: calc(100svh - var(--header-h));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .plate-main {
@@ -310,7 +314,7 @@ code {
   grid-template-columns: minmax(17rem, 0.95fr) minmax(0, 1.2fr);
   grid-template-areas:
     "title blurb"
-    "identity blurb";
+    "title blurb";
   gap: 1.6rem 2.6rem;
   align-items: start;
   padding: 1.55rem 2rem 1.9rem 1.5rem;
@@ -336,11 +340,20 @@ code {
   background: linear-gradient(90deg, var(--accent-deep), var(--accent-hi));
 }
 
+.hero-eyebrow {
+  margin: 0 0 0.85rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 .hero h1 {
-  font-size: clamp(2.15rem, 5.2vw, 3.85rem);
+  font-size: clamp(1.65rem, 3.5vw, 2.55rem);
   font-weight: 650;
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.12;
 }
 
 .hero h1 .accent {
@@ -354,6 +367,73 @@ code {
   font-weight: 650;
 }
 
+.hero-what {
+  color: var(--text-muted);
+  max-width: 38rem;
+  font-size: 1.05rem;
+  margin: 0 0 1.35rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.9rem 1.25rem;
+  margin-bottom: 1.4rem;
+}
+
+.hero-cta {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  background: var(--accent);
+  color: var(--bg);
+  text-decoration: none;
+  padding: 0.75rem 1.15rem 0.7rem;
+  border: 1px solid var(--accent-line);
+  min-width: 14rem;
+}
+
+.hero-cta:hover,
+.hero-cta:focus-visible {
+  background: var(--accent-hi);
+  color: var(--bg);
+}
+
+.hero-cta-label {
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.86rem;
+}
+
+.hero-cta code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Segoe UI Mono", Menlo, monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--bg);
+  background: transparent;
+}
+
+.hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent-hi);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent-line) 70%, transparent);
+  padding: 0.2rem 0;
+  align-self: center;
+}
+
+.hero-secondary:hover,
+.hero-secondary:focus-visible {
+  color: var(--accent);
+}
+
 .hero-blurb {
   grid-area: blurb;
   align-self: center;
@@ -361,9 +441,7 @@ code {
 }
 
 .hero-identity {
-  grid-area: identity;
-  align-self: end;
-  padding: 0 0.35rem 0.35rem;
+  padding: 0;
 }
 
 .identity-name {
@@ -1433,5 +1511,90 @@ code {
     text-transform: uppercase;
     color: var(--accent);
     font-weight: 600;
+  }
+}
+
+
+/* -------------------------------------------------------------------------- */
+/* Draft additions: hero is already updated above; about skeleton, cards, footer */
+/* -------------------------------------------------------------------------- */
+
+.about-person {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, 12rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+  margin-bottom: 1.6rem;
+}
+
+.about-photo .hud-inner {
+  min-height: 12rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(160deg, color-mix(in srgb, var(--bg-ramp) 55%, var(--panel)) 0%, var(--panel) 70%);
+}
+
+.placeholder-label,
+.placeholder-background {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.placeholder-background {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px dashed var(--accent-line);
+  color: var(--accent-hi);
+}
+
+.about-person-copy p:first-child {
+  color: var(--text);
+  font-size: 1.12rem;
+}
+
+.access-card a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.access-card a:hover,
+.access-card a:focus-visible {
+  color: var(--accent);
+}
+
+.access-card .hud-inner {
+  min-height: 12.5rem;
+}
+
+.grok-note {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.summary-note a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.summary-note a:hover,
+.summary-note a:focus-visible {
+  color: var(--accent);
+}
+
+@media (max-width: 800px) {
+  .about-person {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo .hud-inner {
+    min-height: 8rem;
   }
 }
