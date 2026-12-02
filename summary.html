@@ -55,6 +55,7 @@
       </nav>
     </div>
   </header>
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
 
   <main id="top">
     <section class="summary-hero" aria-labelledby="summary-title">
@@ -99,7 +100,11 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>The taster does not include full dual-ledger isolation, causal checks, production transport, or the complete framework. Those stay in the paid-licence source (private repository: Sovereign-Compute).</p>
+                <ul>
+                  <li>Full dual-ledger isolation: the Node Ledger holds passports; the Job Ledger holds jobs, proofs and resume tokens.</li>
+                  <li>Causal checks and integrity proofs (who / what-loaded / what-left).</li>
+                  <li>Production transport, beyond the taster’s local UDP loopback, and a token-authenticated API.</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
@@ -183,7 +188,11 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>Full version details on request.</p>
+                <ul>
+                  <li>A persistent track store — missing history is never an error.</li>
+                  <li>A clear pre-launch recommendation.</li>
+                  <li>The full private prototype: isolated engine verification, swap without invalidating the rest of the vehicle, and handling, stability and power-budget checks.</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
@@ -217,7 +226,10 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>Full version details on request.</p>
+                <ul>
+                  <li>An importable TrackStore (<code>record</code> / <code>history</code>) that can be dropped into an orchestrator.</li>
+                  <li>An interactive track visual (<code>python visual.py</code>).</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
@@ -251,7 +263,11 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>Full version details on request.</p>
+                <ul>
+                  <li>Working hierarchical RTL and a software twin of the closed thermal/intensity control loop.</li>
+                  <li>A full TX/RX PHY path (2×2 ZF MIMO and polar coding) under TBU control — co-simulation, not silicon measurements.</li>
+                  <li>Thermal RTL (TBCU) and intensity RTL (approximate ALU and pruning controller), with kernels including FFT, OFDM, channel equalisation and soft demap.</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
@@ -329,7 +345,11 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>Commercial evaluation and source licence terms are present in the materials. What a paid version adds beyond that evaluation path is not itemised. Full version details on request.</p>
+                <ul>
+                  <li>A 2D interactive viewer (<code>python gui.py</code>) and an interactive 3D wing view (<code>python view3d.py</code>).</li>
+                  <li>Polar export of Cd, Cl and L/D (<code>python scripts/export_polar.py</code>).</li>
+                  <li>An L/D optimisation example that searches for the best thickness (<code>python examples/optimize_ld.py</code>).</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
@@ -367,7 +387,11 @@
               </section>
               <section>
                 <h3>What the paid version adds</h3>
-                <p>Commercial evaluation and source licence terms are present in the materials. Full version details on request.</p>
+                <ul>
+                  <li>Poles can be added, deleted and dragged while the simulation runs.</li>
+                  <li>A custom closed contour path, drawn with right-click and drag.</li>
+                  <li>Pole-order controls for simple, double and triple poles (keys 1, 2 and 3).</li>
+                </ul>
               </section>
             </div>
             <aside class="framework-pricing">
