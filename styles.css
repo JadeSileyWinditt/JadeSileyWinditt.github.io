@@ -1630,3 +1630,183 @@ code {
     max-width: 22rem;
   }
 }
+
+/* -------------------------------------------------------------------------- */
+/* Buyer path: offer line, licence badges, how to buy, licence terms          */
+/* -------------------------------------------------------------------------- */
+
+.hero-offer {
+  color: var(--text-muted);
+  max-width: 38rem;
+  font-size: 1.02rem;
+  margin: 0 0 1.2rem;
+}
+
+.hero-offer strong {
+  color: var(--accent-hi);
+  font-weight: 650;
+}
+
+.hero-cta-alt {
+  background: transparent;
+  color: var(--accent-hi);
+  border: 1px solid var(--accent-line);
+}
+
+.hero-cta-alt:hover,
+.hero-cta-alt:focus-visible {
+  background: var(--badge-public-bg);
+  color: var(--accent-hi);
+}
+
+.hero-cta-sub {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.licence-note {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.licence-note a {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent-hi);
+  background: var(--badge-public-bg);
+  border: 1px solid var(--accent-line);
+  padding: 0.38rem 0.75rem;
+  text-decoration: none;
+}
+
+.licence-note a:hover,
+.licence-note a:focus-visible {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.access-in-pricing {
+  margin-top: 2.2rem;
+}
+
+.buy {
+  margin-top: 2.4rem;
+}
+
+.steps-grid {
+  list-style: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.step-card .hud-inner {
+  min-height: 9rem;
+}
+
+.step-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-card p:not(.access-kicker) {
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  margin: 0;
+}
+
+.buy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.buy-note {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0.4rem 0 0;
+}
+
+.buy-note a,
+.contact-eval a,
+.contact-reply a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.licence-terms {
+  padding-top: 3rem;
+}
+
+.terms-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.terms-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.97rem;
+}
+
+.terms-list li + li {
+  margin-top: 0.35rem;
+}
+
+.terms-grid .access-card .hud-inner {
+  min-height: 0;
+}
+
+.terms-grid {
+  margin-bottom: 1rem;
+}
+
+.contact-reply {
+  color: var(--text-muted);
+  margin: 1rem 0 0;
+  max-width: 24rem;
+}
+
+.contact-eval {
+  margin: 0.9rem 0 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1024px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .terms-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step-card .hud-inner {
+    min-height: 0;
+  }
+
+  .hero-cta-alt {
+    min-width: 0;
+  }
+}
