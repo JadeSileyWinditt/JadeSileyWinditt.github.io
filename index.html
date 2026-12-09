@@ -70,7 +70,7 @@
             </div>
           </div>
           <div class="hero-blurb">
-            <p class="hero-what">Sovereign Compute is a framework for compute that remains usable when the link is intermittent and the ground segment cannot be assumed perfect. The public taster shows k-of-n placement, a node kill, then resume after delay.</p>
+            <p class="hero-what">Sovereign Compute is a framework for compute that remains usable when the link is intermittent and the ground segment cannot be assumed perfect. The public taster shows k-of-n placement, a node kill, then resume on the surviving nodes.</p>
             <p class="hero-offer"><strong>Research and individual source licences from £50 + VAT.</strong> Commercial on request. Licences are available now.</p>
             <div class="hero-actions">
               <a class="hero-cta" href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">
@@ -110,7 +110,7 @@
               </div>
               <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">sovereign-compute-taster</a></h4>
               <p class="project-desc">Controlled taster: one-command delay-tolerant placement and resume. Full source under paid licence.</p>
-              <p class="project-extra">Jobs keep running when nodes disappear and packets drop. The taster shows k-of-n placement, a node kill, then resume after delay, in one command: <code>bash setup_and_run.sh</code>.</p>
+              <p class="project-extra">Jobs keep running when nodes disappear and packets drop. The taster shows k-of-n placement, a node kill, then resume on the surviving nodes, in one command: <code>bash setup_and_run.sh</code>.</p>
               <a class="project-link" href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
               <figure class="taster-demo">
                 <video muted loop playsinline controls preload="metadata" poster="media/demos/sovereign-compute-taster-poster.jpg" width="738" height="506">
@@ -147,7 +147,7 @@
               </div>
               <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a></h4>
               <p class="project-desc">Controlled taster: one-command residual decision layer for Raptor-style engines. Full source under paid licence.</p>
-              <p class="project-extra">A 33-engine stack with a 30/33 healthy floor and ≥ 0.7 twin agreement. “Missing history is never an error.” Isolated checks plus twin agreement are presented as a possible stand-in for a full static fire, provided the 30/33 healthy floor is met; the stack rule still forces a real test when too many engines are degraded. Run with <code>bash setup_and_run.sh</code>.</p>
+              <p class="project-extra">A 33-engine stack with ≥ 0.7 twin agreement. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Any engine that needs a fire forces a real test for the stack, and once integrity drops only a recorded static fire clears it. Run with <code>bash setup_and_run.sh</code>.</p>
               <a class="project-link" href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
               <figure class="taster-demo">
                 <video muted loop playsinline controls preload="metadata" poster="media/demos/raptor-residual-taster-poster.jpg" width="940" height="610">
@@ -179,7 +179,7 @@
               </div>
               <h4 class="project-name">Phx-passport</h4>
               <p class="project-desc">A local node that keeps the track a job leaves behind, and never treats a missing record as an error.</p>
-              <p class="project-extra">Run <code>python track_store.py</code>: history is written to <code>data/tracks.json</code> and reloaded on the next run. Tracks survive restarts. Missing history returns an empty list, not a failure. A chaos test wipes the store mid-run; recovery does not error.</p>
+              <p class="project-extra">Run <code>python3 track_store.py</code>: history is written to <code>data/tracks.json</code> and reloaded on the next run. Tracks survive restarts. Missing history returns an empty list, not a failure. A chaos test wipes the store mid-run; recovery does not error.</p>
               <p class="licence-note"><a href="#pricing">Private · licence available now</a></p>
             </div>
           </article>
@@ -246,8 +246,8 @@
                 <span class="lang">Python</span>
               </div>
               <h4 class="project-name">residue-theorem-2d-particle-simulator</h4>
-              <p class="project-desc">Enhanced 2D particle physics engine rewritten with complex numbers, rational force fields generated by draggable poles, and residue-theorem / contour-integration foundations. Includes potential-flow visualiser mode.</p>
-              <p class="project-extra">Complex-number positions and velocities; rational force fields from draggable poles; net impulse follows the residue theorem. Live controls from the README: K Keplerian mode · J Joukowski airfoil · S Riemann sphere · B 1000-particle benchmark.</p>
+              <p class="project-desc">Enhanced 2D particle physics engine rewritten with complex numbers, rational force fields generated by poles placed with the mouse, and residue-theorem / contour-integration foundations. Includes a potential-flow library.</p>
+              <p class="project-extra">Complex-number positions and velocities; rational force fields from poles placed with the mouse; net impulse follows the residue theorem. Live controls from the README: K Keplerian mode · J Joukowski airfoil · S Riemann sphere · B 1000-particle benchmark.</p>
               <p class="licence-note"><a href="#pricing">Private · licence available now</a></p>
             </div>
           </article>
@@ -278,14 +278,14 @@
       <header class="section-head">
         <p class="eyebrow">At a glance</p>
         <h2 id="stats-title">Date, repositories, and release status</h2>
-        <p class="section-lede">The public prototype release date lives in the repository READMEs; source licences are available now. The Sovereign Compute taster now has a first GitHub Release, <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">v0.1.0-taster</a>.</p>
+        <p class="section-lede">The public prototype release date lives in the repository READMEs; source licences are available now. Both public tasters have GitHub Releases: <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">Sovereign Compute v0.1.0-taster</a> and <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster/releases/tag/v0.1.1-taster" rel="noopener noreferrer">Raptor Residual v0.1.1-taster</a>.</p>
       </header>
       <div class="stats-grid">
         <article class="hud stat-tile">
           <div class="hud-inner">
             <p class="stat-value">11</p>
             <h3 class="stat-label">Repositories</h3>
-            <p class="stat-note">One tagged GitHub Release so far: <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">Sovereign Compute taster v0.1.0</a>.</p>
+            <p class="stat-note">Three tagged GitHub Releases so far: <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">Sovereign Compute taster v0.1.0</a>, and Raptor Residual taster <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">v0.1.0</a> and <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster/releases/tag/v0.1.1-taster" rel="noopener noreferrer">v0.1.1</a>.</p>
           </div>
         </article>
         <article class="hud stat-tile">
@@ -297,9 +297,9 @@
         </article>
         <article class="hud stat-tile">
           <div class="hud-inner">
-            <p class="stat-value">8 · 1 · 1</p>
+            <p class="stat-value">8 · 1 · 1 · 1</p>
             <h3 class="stat-label">Languages</h3>
-            <p class="stat-note">Python ×8, SystemVerilog ×1 (6G baseband), none set on the profile.</p>
+            <p class="stat-note">Python ×8, SystemVerilog ×1 (6G baseband), HTML ×1 (this site), none set on the profile.</p>
           </div>
         </article>
         <article class="hud stat-tile">
@@ -481,7 +481,7 @@
             <div class="hud-inner">
               <p class="access-kicker">Questions</p>
               <h4>Profile repo</h4>
-              <p>Access policy in the <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt/blob/main/Readme.md" rel="noopener noreferrer">profile Readme</a>. Terms: <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt/blob/main/COMMERCIAL.md" rel="noopener noreferrer">COMMERCIAL.md</a>.</p>
+              <p>Access policy in the <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt#readme" rel="noopener noreferrer">profile Readme</a>. Terms: <a href="https://github.com/JadeSileyWinditt/JadeSileyWinditt/blob/main/COMMERCIAL.md" rel="noopener noreferrer">COMMERCIAL.md</a>.</p>
               <p><a href="mailto:jadeavsileywinditt@gmail.com">jadeavsileywinditt@gmail.com</a></p>
             </div>
           </article>
@@ -613,6 +613,6 @@
   </dialog>
 
   <script src="script.js"></script>
-<script data-goatcounter="https://sovereigncompute.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://sovereigncompute.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

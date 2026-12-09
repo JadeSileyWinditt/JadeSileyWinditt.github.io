@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Local links, assets and anchors
+        run: python .github/check_site.py
+      - name: SVGs are well-formed XML
+        run: python -c "import glob, xml.dom.minidom; [xml.dom.minidom.parse(f) for f in glob.glob('**/*.svg', recursive=True)]"

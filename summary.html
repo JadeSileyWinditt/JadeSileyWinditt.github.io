@@ -96,7 +96,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>The public repository <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">sovereign-compute-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It shows k-of-n placement, a node kill, then resume after delay; packet drops on a real UDP loopback; and state that survives restart. The taster is provided for evaluation only. A first tagged release, <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">v0.1.0-taster</a>, is on GitHub.</p>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster" rel="noopener noreferrer">sovereign-compute-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It shows k-of-n placement, a node kill, then resume on the surviving nodes; packet drops simulated over a real UDP loopback socket; and state that survives restart. The taster is provided for evaluation only. A first tagged release, <a href="https://github.com/JadeSileyWinditt/sovereign-compute-taster/releases/tag/v0.1.0-taster" rel="noopener noreferrer">v0.1.0-taster</a>, is on GitHub.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -113,7 +113,7 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/sovereign-compute.svg" width="800" height="340" alt="Architecture diagram for Sovereign Compute: a job is placed k-of-n onto T0, T1 and T2 nodes; a kill or drop is followed by delay-tolerant resume. The taster uses a UDP loopback with drop and delay. Paid source keeps dual-ledger isolation, causal checks and production transport.">
+              <img src="media/diagrams/sovereign-compute.svg" width="800" height="340" alt="Architecture diagram for Sovereign Compute: a job is placed k-of-n onto T0, T1 and T2 nodes; a kill or drop is followed by resume on the surviving nodes. The taster uses a UDP loopback with simulated drops. Paid source keeps dual-ledger isolation, causal checks and production transport.">
             </figure>
 
             <figure class="taster-demo">
@@ -142,7 +142,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with a 30/33 healthy floor and twin agreement of at least 0.7. “Missing history is never an error.” Isolated checks plus twin agreement are presented as a possible stand-in for a full static fire, provided the 30/33 healthy floor is met; the stack rule still forces a real test when too many engines are degraded. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with twin agreement of at least 0.7. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Any engine that needs a fire forces a real test for the stack, and once integrity drops only a recorded static fire clears it. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -159,7 +159,7 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/raptor-residual.svg" width="800" height="340" alt="Architecture diagram for the Raptor residual layer: a 33-engine stack feeds residual confidence per engine; isolated checks plus twin agreement of at least 0.7 produce a stack decision with a 30 of 33 healthy floor. Missing history is never an error.">
+              <img src="media/diagrams/raptor-residual.svg" width="800" height="340" alt="Architecture diagram for the Raptor residual layer: a 33-engine stack feeds residual confidence per engine; isolated checks plus twin agreement of at least 0.7 produce a stack decision; any engine that needs a fire forces a real test. Missing history is never an error.">
             </figure>
 
             <figure class="taster-demo">
@@ -226,13 +226,13 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>There is no public taster repository. The profile evaluation guide lists Phx-passport among the private one-command entry points available in a 7-day read-only evaluation window after verification: the entry point installs what is needed, runs the main demo, then runs the chaos suite. In-repo, <code>python track_store.py</code> writes history to <code>data/tracks.json</code>, which survives restarts; missing history returns an empty list, not a failure; a chaos test wipes the store mid-run and recovery does not error.</p>
+                <p>There is no public taster repository. The profile evaluation guide lists Phx-passport among the private one-command entry points available in a 7-day read-only evaluation window after verification: the entry point runs the main demo, then runs the chaos suite. In-repo, <code>python3 track_store.py</code> writes history to <code>data/tracks.json</code>, which survives restarts; missing history returns an empty list, not a failure; a chaos test wipes the store mid-run and recovery does not error.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
                 <ul>
                   <li>An importable TrackStore (<code>record</code> / <code>history</code>) that can be dropped into an orchestrator.</li>
-                  <li>An interactive track visual (<code>python visual.py</code>).</li>
+                  <li>An interactive track visual (<code>python3 visual.py</code>).</li>
                 </ul>
               </section>
             </div>
@@ -263,7 +263,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>There is no public taster repository. The profile evaluation guide lists this work among the private one-command entry points (demo, then chaos). An importable envelope check is described (<code>python envelope.py</code> / <code>stays_under_envelope(...)</code>). A chaos test spikes load and confirms the TBU path brings power back under the envelope.</p>
+                <p>There is no public taster repository. The profile evaluation guide lists this work among the private one-command entry points (demo, then chaos). An importable envelope check is described (<code>python3 envelope.py</code> / <code>stays_under_envelope(...)</code>). A chaos test spikes load and confirms the TBU path brings power back under the envelope.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -311,7 +311,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>There is no public taster repository. The work is an alpha prototype. It uses a deterministic Keplerian boundary scan with no ML classifiers; the scan sends requests whose calculated mass is above the project’s published threshold (9.62 solar masses) to the tarpit. The core Keplerian engine and asynchronous tarpit are described as operational. A FastAPI gateway with health telemetry, a structured adversarial tensor test suite, CI security scanning, and Docker Compose for local evaluation are described in the materials. The README heading “v2.2.0” is not a GitHub release or tag. Greater than 5,000 RPS and multi-language coefficient calibration remain under active evaluation. It is not recommended for mission-critical production use without isolated sandbox testing.</p>
+                <p>There is no public taster repository. The work is an alpha prototype. It uses a deterministic Keplerian boundary scan with no ML classifiers; the scan sends requests whose calculated mass is above the project’s published threshold (9.62 solar masses) to the tarpit. The core Keplerian engine and asynchronous tarpit are described as operational. A FastAPI gateway with health telemetry, a structured adversarial tensor test suite, CI test runs, and Docker Compose for local evaluation are described in the materials. The README heading “v2.2.0” is not a GitHub release or tag. Greater than 5,000 RPS and multi-language coefficient calibration remain under active evaluation. It is not recommended for mission-critical production use without isolated sandbox testing.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -347,14 +347,14 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>There is no public taster repository. A quick evaluation of about 30 seconds is described in-repo: after <code>pip install numpy</code>, <code>python quick_eval.py</code> prints Cd, Cl and L/D for a standard airfoil case.</p>
+                <p>There is no public taster repository. A quick evaluation of about 30 seconds is described in-repo: after <code>pip install numpy</code>, <code>python3 quick_eval.py</code> prints Cd, Cl and L/D for a standard airfoil case.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
                 <ul>
-                  <li>A 2D interactive viewer (<code>python gui.py</code>) and an interactive 3D wing view (<code>python view3d.py</code>).</li>
-                  <li>Polar export of Cd, Cl and L/D (<code>python scripts/export_polar.py</code>).</li>
-                  <li>An L/D optimisation example that searches for the best thickness (<code>python examples/optimize_ld.py</code>).</li>
+                  <li>A 2D interactive viewer (<code>python3 gui.py</code>) and an interactive 3D wing view (<code>python3 view3d.py</code>).</li>
+                  <li>Polar export of Cd, Cl and L/D (<code>python3 scripts/export_polar.py</code>).</li>
+                  <li>An L/D thickness sweep (<code>python3 examples/optimize_ld.py</code>). L/D does not yet vary with thickness; the lift model is under review.</li>
                 </ul>
               </section>
             </div>
@@ -385,7 +385,7 @@
             <div class="framework-facts">
               <section>
                 <h3>The problem</h3>
-                <p>A 2D particle engine on complex numbers and the residue theorem. Rational force fields come from draggable poles; the engine includes a potential-flow visualiser.</p>
+                <p>A 2D particle engine on complex numbers and the residue theorem. Rational force fields come from poles placed with the mouse; the repository also includes a potential-flow library.</p>
               </section>
               <section>
                 <h3>What the free taster shows</h3>
@@ -406,7 +406,7 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/residue-theorem.svg" width="800" height="340" alt="Architecture diagram for the residue-theorem particle engine: poles on the complex plane supply an impulse through the residue theorem, which drives a potential-flow visualiser.">
+              <img src="media/diagrams/residue-theorem.svg" width="800" height="340" alt="Architecture diagram for the residue-theorem particle engine: poles on the complex plane supply an impulse through the residue theorem, alongside a potential-flow library.">
             </figure>
           </div>
         </div>
@@ -422,6 +422,6 @@
   </footer>
 
   <script src="script.js"></script>
-<script data-goatcounter="https://sovereigncompute.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://sovereigncompute.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
