@@ -147,7 +147,7 @@
               </div>
               <h4 class="project-name"><a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a></h4>
               <p class="project-desc">Controlled taster: one-command residual decision layer for Raptor-style engines. Full source under paid licence.</p>
-              <p class="project-extra">A 33-engine stack with ≥ 0.7 twin agreement. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Any engine that needs a fire forces a real test for the stack, and once integrity drops only a recorded static fire clears it. Run with <code>bash setup_and_run.sh</code>.</p>
+              <p class="project-extra">A 33-engine stack with a 30/33 healthy floor and ≥ 0.7 twin agreement. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Every engine that needs a static fire is listed and must be fired; the stack needs a full static fire when healthy engines fall below the floor (30 of 33). Once integrity drops only a recorded static fire clears it. Run with <code>bash setup_and_run.sh</code>.</p>
               <a class="project-link" href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
               <figure class="taster-demo">
                 <video muted loop playsinline controls preload="metadata" poster="media/demos/raptor-residual-taster-poster.jpg" width="940" height="610">
@@ -233,8 +233,8 @@
                 <img src="media/rubik-aero-poster.webp" alt="Gold Rubik Aero poster by Jade Siley-Winditt: RUBIK AERO, Structure-Preserving Aero Tools, with a wireframe aircraft and a cube." width="1152" height="1712">
               </button>
               <h4 class="project-name">rubik-aero-demo</h4>
-              <p class="project-desc">Educational demo of discrete permutation (Rubik-style) advection for ideal fluid flow vs. dissipative case. Illustrates the melting Rubik's cube analogy and the missing viscous piece for real aerodynamics.</p>
-              <p class="project-extra">Structure-preserving discrete advection: volume-preserving rearrangements plus a near-wall model return Cd, Cl and L/D. Quick evaluation in about 30 seconds.</p>
+              <p class="project-desc">Educational two-dimensional incompressible Navier–Stokes solver on a cell grid, returning Cd, Cl and L/D from the integrated surface pressure and wall shear.</p>
+              <p class="project-extra">Two-dimensional incompressible Navier–Stokes solver: Cd, Cl and L/D come from the integrated surface pressure and wall shear. Quick evaluation in about 30 seconds.</p>
               <p class="licence-note"><a href="#pricing">Private · licence available now</a></p>
             </div>
           </article>
@@ -324,7 +324,7 @@
             <button type="button" class="gallery-open gallery-media" data-full="media/rubik-aero-poster.webp" data-alt="Gold Rubik Aero poster by Jade Siley-Winditt: RUBIK AERO, Structure-Preserving Aero Tools, with a wireframe aircraft and a cube.">
               <img src="media/rubik-aero-poster.webp" alt="Gold Rubik Aero poster by Jade Siley-Winditt: RUBIK AERO, Structure-Preserving Aero Tools, with a wireframe aircraft and a cube." width="1152" height="1712">
             </button>
-            <figcaption>Rubik Aero — structure-preserving aero tools.</figcaption>
+            <figcaption>Rubik Aero — Navier–Stokes aero solver.</figcaption>
           </div>
         </figure>
         <figure class="hud gallery-card">

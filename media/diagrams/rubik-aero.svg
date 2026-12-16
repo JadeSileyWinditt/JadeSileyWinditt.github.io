@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-labelledby="t d">
   <title id="t">Rubik Aero</title>
-  <desc id="d">Volume-preserving rearrangements plus a near-wall model return drag, lift and lift-to-drag for a standard airfoil case. Educational, structure-preserving discrete advection. The near-wall model is not calibrated to wind-tunnel data.</desc>
+  <desc id="d">A two-dimensional incompressible Navier–Stokes solver returns drag, lift and lift-to-drag from surface pressure and wall shear for a standard airfoil case. Educational Navier–Stokes solver. The solver is not calibrated to wind-tunnel data.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
       <path d="M0,0 L10,4 L0,8 Z" fill="#a88b4a"/>
@@ -63,18 +63,19 @@
   <rect x="24" y="36" width="56" height="2" fill="url(#accentBar)"/>
   
   <path d="M38.0,100.0 H258.0 L268.0,110.0 V186.0 L258.0,196.0 H38.0 L28.0,186.0 V110.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
-  <text x="148.0" y="136.5" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Volume-preserving</text>
-  <text x="148.0" y="152.5" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">rearrangements</text>
+  <text x="148.0" y="136.5" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Incompressible</text>
+  <text x="148.0" y="152.5" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">Navier–Stokes solver</text>
   <line x1="272.0" y1="148.0" x2="312.0" y2="148.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
   <path d="M326.0,100.0 H506.0 L516.0,110.0 V186.0 L506.0,196.0 H326.0 L316.0,186.0 V110.0 Z" fill="url(#panelGrad)" stroke="#a88b4a" stroke-width="1.25"/>
-  <text x="416.0" y="152.0" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Near-wall model</text>
+  <text x="416.0" y="152.0" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">Surface pressure</text>
+  <text x="416.0" y="160.0" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">+ wall shear</text>
   <line x1="520.0" y1="148.0" x2="560.0" y2="148.0" stroke="#a88b4a" stroke-width="1.25" marker-end="url(#arrow)"/>
   <path d="M574.0,88.0 H762.0 L772.0,98.0 V198.0 L762.0,208.0 H574.0 L564.0,198.0 V98.0 Z" fill="#0a0908" stroke="#b8975a" stroke-width="1.25"/>
   <text x="668.0" y="133.6" text-anchor="middle" fill="#f4f1ea" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" letter-spacing="0.06em">Forces</text>
   <text x="668.0" y="149.6" text-anchor="middle" fill="#e3d2a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" letter-spacing="0.04em">Cd   ·   Cl   ·   L/D</text>
 
-  <text x="28.0" y="250.0" text-anchor="start" fill="#b8975a" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="10" font-weight="500" letter-spacing="0.12em">EDUCATIONAL DEMO  ·  STRUCTURE-PRESERVING DISCRETE ADVECTION</text>
+  <text x="28.0" y="250.0" text-anchor="start" fill="#b8975a" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="10" font-weight="500" letter-spacing="0.12em">EDUCATIONAL DEMO  ·  2D INCOMPRESSIBLE NAVIER–STOKES SOLVER</text>
   <text x="28.0" y="278.0" text-anchor="start" fill="#b9b3a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.02em">Quick evaluation prints Cd, Cl and L/D for a standard airfoil case. A NACA 0012 comparison is described;</text>
-  <text x="28.0" y="298.0" text-anchor="start" fill="#b9b3a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.02em">divergence is expected and reported. The near-wall model is not calibrated to wind-tunnel data.</text>
+  <text x="28.0" y="298.0" text-anchor="start" fill="#b9b3a8" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" letter-spacing="0.02em">divergence is expected and reported. The solver is not calibrated to wind-tunnel data.</text>
 
 </svg>

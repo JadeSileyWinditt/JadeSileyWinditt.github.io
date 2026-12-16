@@ -142,7 +142,7 @@
               </section>
               <section>
                 <h3>What the free taster shows</h3>
-                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with twin agreement of at least 0.7. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Any engine that needs a fire forces a real test for the stack, and once integrity drops only a recorded static fire clears it. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
+                <p>The public repository <a href="https://github.com/JadeSileyWinditt/raptor-residual-taster" rel="noopener noreferrer">raptor-residual-taster</a> is a one-command evaluation (<code>bash setup_and_run.sh</code>). It demonstrates a 33-engine stack with a 30/33 healthy floor and twin agreement of at least 0.7. “Missing history is never an error.” While an engine’s integrity is intact, isolated checks plus twin agreement raise its residual confidence and can stand in for a full static fire. Every engine that needs a static fire is listed and must be fired; the stack needs a full static fire when healthy engines fall below the floor (30 of 33). Once integrity drops only a recorded static fire clears it. The runner initialises a clean 33-engine stack, applies a short scenario (twin boost, gap, anomaly, hard-limit sensor reading), and prints the stack decision together with a recent decision log. The taster is provided for evaluation only.</p>
               </section>
               <section>
                 <h3>What the paid version adds</h3>
@@ -159,7 +159,7 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/raptor-residual.svg" width="800" height="340" alt="Architecture diagram for the Raptor residual layer: a 33-engine stack feeds residual confidence per engine; isolated checks plus twin agreement of at least 0.7 produce a stack decision; any engine that needs a fire forces a real test. Missing history is never an error.">
+              <img src="media/diagrams/raptor-residual.svg" width="800" height="340" alt="Architecture diagram for the Raptor residual layer: a 33-engine stack feeds residual confidence per engine; isolated checks plus twin agreement of at least 0.7 produce a stack decision with a 30 of 33 healthy floor. Every engine that needs a static fire is listed. Missing history is never an error.">
             </figure>
 
             <figure class="taster-demo">
@@ -288,7 +288,7 @@
             <p>The 12–15× figure is an ops-intensity target, not a full-system energy claim including SRAM, DRAM and control overhead. Worst-case net benefit can land nearer about 1.5–3×. The hard thermal claim is the ≤ 4 W envelope under the control policy. The figures below are from the internal co-simulation model, not silicon measurements.</p>
             <ul class="result-list">
               <li><span class="result-value">8.4 W</span> unconstrained over-subscription peak <span class="result-tag">co-simulation</span></li>
-              <li><span class="result-value">0.92 W</span> controlled peak (TBU + prune + intensity) <span class="result-tag">co-simulation</span></li>
+              <li><span class="result-value">2.80 W</span> controlled peak (TBU + prune + intensity), compute only; 4.00 W compute + memory <span class="result-tag">co-simulation</span></li>
               <li><span class="result-value">2.8 W</span> intensity-cap design power <span class="result-tag">co-simulation</span></li>
               <li><span class="result-value">4.0 W</span> thermal envelope — respected <span class="result-tag">co-simulation</span></li>
             </ul>
@@ -343,7 +343,7 @@
             <div class="framework-facts">
               <section>
                 <h3>The problem</h3>
-                <p>An educational demo of structure-preserving discrete advection for aerodynamic force prediction. Volume-preserving rearrangements plus a near-wall model return Cd, Cl and L/D.</p>
+                <p>An educational two-dimensional incompressible Navier–Stokes solver for aerodynamic force prediction. Cd, Cl and L/D come from the integrated surface pressure and wall shear.</p>
               </section>
               <section>
                 <h3>What the free taster shows</h3>
@@ -354,7 +354,7 @@
                 <ul>
                   <li>A 2D interactive viewer (<code>python3 gui.py</code>) and an interactive 3D wing view (<code>python3 view3d.py</code>).</li>
                   <li>Polar export of Cd, Cl and L/D (<code>python3 scripts/export_polar.py</code>).</li>
-                  <li>An L/D thickness sweep (<code>python3 examples/optimize_ld.py</code>). L/D does not yet vary with thickness; the lift model is under review.</li>
+                  <li>An L/D thickness sweep (<code>python3 examples/optimize_ld.py</code>).</li>
                 </ul>
               </section>
             </div>
@@ -364,12 +364,12 @@
             </aside>
 
             <figure class="framework-diagram">
-              <img src="media/diagrams/rubik-aero.svg" width="800" height="340" alt="Architecture diagram for Rubik Aero: volume-preserving rearrangements plus a near-wall model return drag, lift and lift-to-drag for a standard airfoil case.">
+              <img src="media/diagrams/rubik-aero.svg" width="800" height="340" alt="Architecture diagram for Rubik Aero: a two-dimensional incompressible Navier–Stokes solver returns drag, lift and lift-to-drag from surface pressure and wall shear for a standard airfoil case.">
             </figure>
           </div>
           <aside class="framework-results">
             <h3>Measured results</h3>
-            <p>No published Cd, Cl or L/D figures appear on the site or in the launch materials. A NACA 0012 comparison is described; divergence is expected and reported. The near-wall model is not calibrated to wind-tunnel data.</p>
+            <p>No published Cd, Cl or L/D figures appear on the site or in the launch materials. A NACA 0012 comparison is described; divergence is expected and reported. The solver is not calibrated to wind-tunnel data.</p>
           </aside>
         </div>
       </article>
