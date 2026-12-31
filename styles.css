@@ -1810,3 +1810,16 @@ code {
     min-width: 0;
   }
 }
+
+.architecture-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.4rem;
+}
+
+.architecture-stack figcaption {
+  margin-top: 0.55rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
